@@ -72,6 +72,3 @@ The application is hosted on **Vercel**, which provides:
 
 ---
 
-
-## 📄 Project Structure
-
